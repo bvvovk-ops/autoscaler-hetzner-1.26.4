@@ -179,7 +179,7 @@ func newManager() (*hetznerManager, error) {
 
 	m.nodeGroups[drainingNodePoolId] = &hetznerNodeGroup{
 		manager:      m,
-		instanceType: "cx11",
+		instanceType: "cx23",
 		region:       "fsn1",
 		targetSize:   0,
 		maxSize:      0,
